@@ -10,6 +10,7 @@ public:
     Node* next;
 
     Node(const std::string& name);
+    ~Node();
 };
 
 #endif
